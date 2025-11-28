@@ -1,0 +1,68 @@
+
+@font-face {
+    font-family: Figtree;
+    src: url(./assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+    margin: 0;
+    background-color: hsl(47, 88%, 63%);
+}
+
+section {
+
+    margin: 30px auto;
+    max-width: 350px;
+    padding: 20px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+}
+
+.illustration-article {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.category {
+    display: inline-block;
+    background-color: hsl(47, 88%, 63%);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.date {
+    font-weight: 500;
+}
+.title {
+    font-size: 24px;
+    margin: 10px 0;
+    font-weight: 700;
+    color: hsl(0, 0%, 7%);
+}
+
+.description {
+    margin: 15px 0;
+    color: hsl(0, 0%, 42%);
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.author img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.author span {
+    margin: 0;
+    font-weight: 700;
+}
